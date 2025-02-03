@@ -10,12 +10,12 @@ The module creates an fhempy device with preset attributes
 
 The state of the device is one of
 
-1. ### **up** blind is fully up (Opened = position 0), command can only be down
-2. ### down blind is fully down (Closed position is 100), command can only be up
-3. ### Stopped_Opening the blind motion has been stopped while opening its next move is down
-4. ### Stopped_Closing the blind motion has been stopped while closing its next move is up
-5. ### Opening the blind is opening next command is stop
-6. ### Closing the blind is closing next command is stop
+1. ### up > blind is fully up (Opened = position 0), command can only be down
+2. ### down > blind is fully down (Closed position is 100), command can only be up
+3. ### Stopped_Opening > the blind motion has been stopped while opening its next move is down
+4. ### Stopped_Closing > the blind motion has been stopped while closing its next move is up
+5. ### Opening > the blind is opening next command is stop
+6. ### Closing > the blind is closing next command is stop
 
 The current motion is stored in the reading direction, which is updated either when the blind finishes moving or a stop is issued
 
